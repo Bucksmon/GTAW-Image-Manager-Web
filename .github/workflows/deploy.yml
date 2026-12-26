@@ -26,8 +26,8 @@ jobs:
           node-version: 24
 
       - name: Install dependencies
-      run: npm install --no-audit --no-fund
-      working-directory: frontend
+        run: npm install --no-audit --no-fund
+        working-directory: frontend
       
       - name: Build
         run: npm run build
